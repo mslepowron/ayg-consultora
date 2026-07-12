@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 220" width="200" height="220">
+  <g id="leaves">
+    <ellipse cx="100" cy="30" rx="16" ry="24" fill="#5AA648" transform="rotate(-10 100 30)"/>
+    <ellipse cx="70" cy="35" rx="15" ry="23" fill="#E4572E" transform="rotate(-35 70 35)"/>
+    <ellipse cx="130" cy="35" rx="15" ry="23" fill="#F2A93B" transform="rotate(35 130 35)"/>
+    <ellipse cx="45" cy="55" rx="14" ry="22" fill="#F2C438" transform="rotate(-55 45 55)"/>
+    <ellipse cx="155" cy="55" rx="14" ry="22" fill="#4FB0C6" transform="rotate(55 155 55)"/>
+    <ellipse cx="30" cy="80" rx="14" ry="22" fill="#E4572E" transform="rotate(-75 30 80)"/>
+    <ellipse cx="170" cy="80" rx="14" ry="22" fill="#5AA648" transform="rotate(75 170 80)"/>
+    <ellipse cx="85" cy="18" rx="14" ry="21" fill="#4FB0C6" transform="rotate(-15 85 18)"/>
+    <ellipse cx="115" cy="18" rx="14" ry="21" fill="#F2C438" transform="rotate(15 115 18)"/>
+    <ellipse cx="55" cy="20" rx="13" ry="20" fill="#F2A93B" transform="rotate(-25 55 20)"/>
+    <ellipse cx="145" cy="20" rx="13" ry="20" fill="#E4572E" transform="rotate(25 145 20)"/>
+  </g>
+  <g id="figure" fill="#1B4332">
+    <circle cx="100" cy="75" r="12"/>
+    <path d="M100 87 C 80 95, 70 110, 68 130 L 78 132 C 82 115, 90 105, 100 100 C 110 105, 118 115, 122 132 L 132 130 C 130 110, 120 95, 100 87 Z"/>
+    <path d="M88 128 L 112 128 L 116 210 L 84 210 Z"/>
+  </g>
+  <text x="20" y="215" font-family="Georgia, serif" font-size="36" fill="#1B4332">A</text>
+  <text x="150" y="215" font-family="Georgia, serif" font-size="36" fill="#1B4332">G</text>
+</svg>
